@@ -1,0 +1,32 @@
+# TRex Xbim Wiki Pages
+
+_WORK IN PROGRESS_
+
+## What is TRex?
+
+While changing the manual delivery processes in AEC, you'll recognize that this won't work out as expected (and promised) by marketing of commercial software vendors. Mostly because they move digital frontiers inside there products (i.e. APIs) and let you play with the mess or because only subset of standards (i.e. IFC MVDs) are implemented. In both cases, you will need transformations of the provided/exported data to get conform to requirements like EIR (or in German: AIA).
+
+So transforming data programatically or by other more declarative ways is a basic need, once you change from only using software to really living in data-centric universe. This need gets once more really intensive 
+- (A) when short living revisions of models have to be aggregated frequently
+- (B) when multiple EIR/AIA requirements have to be fullfilled by the same software vendor application configuration (not every vendor has the same capability to switch seamlessly between different target export configurations)
+- (C) when multiple disciplines with different solutions of software vendors produce A's and B's
+
+That's the current state of AEC data mess.
+
+## How does TRex attempts to solve it?
+
+The inital idea of TRex to programmatically perform those transformations based on the common standard IFC. To perform a transformation, we need an IFC implementation and a geometry engine. There are a couple well known implementations (i.e. OpenIFC Shell). Here we use Xbim since TRex is also written on basis of .Net-Framework / .Netcore.
+
+A principle sequence with TRex:
+(1) export the IFC models in your software solution to IFC2x3 or IFC4
+(2) let TRex read the IFC models
+(3) programmatically apply different predefined transformation patterns in a sequence and save the output to a new IFC model
+(4) delivery the final processed IFC model to your client/employer
+
+## Example code fragments for typical transformations
+
+- Property / PropertySet removal
+- Placement transformation
+- ...
+
+
