@@ -29,6 +29,8 @@ A principle sequence with TRex:
 
 ### Overview
 
+Transformations are using an async task pattern as a job. Each job takes parameters. Since some jobs need access to the geometry and scene  transformation (base on Xbim Geometry), they are bound to a Windows sub system layout (due to the CLR/CLI bindings to OpenCascade wrappers).
+
 |  Class  |  Description  |  Win  |  *nix  | state |
 |---------|---------------|-------|--------|-------|
 | PropertySetRemovalTransform | Remove property sets by black/ or whitelisting | yes | yes | stable  |
@@ -38,10 +40,8 @@ A principle sequence with TRex:
 | ModelFilterTransform | Filter model by relations, entities and instances | yes | yes | dev |
 | ModelMergeTransform | Merge models by common instances and / or common transform specifications | yes | no | dev |
 
-## Example code fragments for typical transformations
+### Example code fragments for typical transformations
 
-- Property / PropertySet removal
-- Placement transformation
-- ...
+
 
 
