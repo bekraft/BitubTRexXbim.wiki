@@ -23,6 +23,21 @@ A principle sequence with TRex:
 (3) programmatically apply different predefined transformation patterns in a sequence and save the output to a new IFC model
 (4) delivery the final processed IFC model to your client/employer
 
+## Model builder pattern
+
+## Model transformation
+
+### Overview
+
+|  Class  |  Description  |  Win  |  *nix  | state |
+|---------|---------------|-------|--------|-------|
+| PropertySetRemovalTransform | Remove property sets by black/ or whitelisting | yes | yes | stable  |
+| PropertyRemovalTransform | Remove property by name or pattern | yes | yes | dev |
+| ModelPlacementTransform | Relocate a model by a given transform (offset and/or rotation) | yes | no | stable |
+| ProductRepresentationRefactorTransform | Refactor multi-body representations (n-to-one bodies per product) | yes | yes | stable |
+| ModelFilterTransform | Filter model by relations, entities and instances | yes | yes | dev |
+| ModelMergeTransform | Merge models by common instances and / or common transform specifications | yes | no | dev |
+
 ## Example code fragments for typical transformations
 
 - Property / PropertySet removal
