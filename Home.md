@@ -13,15 +13,16 @@ So transforming data programatically or by other more declarative ways is a basi
 
 That's the current state of AEC data mess.
 
-## How does TRex attempts to solve it?
+## How does TRex attempt to solve it?
 
-The inital idea of TRex to programmatically perform those transformations based on the common standard IFC. To perform a transformation, we need an IFC implementation and a geometry engine. There are a couple well known implementations (i.e. OpenIFC Shell). Here we use Xbim since TRex is also written on basis of .Net-Framework / .Netcore.
+The inital idea of TRex is to programmatically perform those transformations based on the common standard IFC meta model. To perform a transformation, you need an IFC implementation and a geometry engine. There are a few well known implementations (i.e. OpenIFC Shell). Here we use Xbim since TRex is also written on basis of .Net-Framework / .Netcore.
 
-A principle sequence with TRex:
-(1) export the IFC models in your software solution to IFC2x3 or IFC4
-(2) let TRex read the IFC models
+Principle transformation sequence with TRex:
+(1) export the IFC models in your software solution to IFC2x3 or IFC4 or use the model builder pattern to build an IFC model from scratch
+(2) let TRex read / use the IFC model
 (3) programmatically apply different predefined transformation patterns in a sequence and save the output to a new IFC model
 (4) delivery the final processed IFC model to your client/employer
+(5) optionally export the model to another model format (currently under development)
 
 ## Model builder pattern
 
